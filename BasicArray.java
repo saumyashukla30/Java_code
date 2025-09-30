@@ -16,9 +16,7 @@ class BasicArray{
 
         }
         while(j<5);
-        // why you are using for loop when you print the array
-        // TC is same
-        //we know the number of iterations in for loop 
-        //but in while we not know the number of iteration
+       
     }
+
 }
